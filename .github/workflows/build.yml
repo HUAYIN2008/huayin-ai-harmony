@@ -17,7 +17,7 @@ jobs:
       - name: Download source
         shell: bash
         run: |
-          curl -L "https://muse.ai/files/1573856739136021/1932053497777171/cwhjo8k8fd5urq1n295oh3cj/huayin-ai-harmony.zip" -o source.zip
+          curl -L "https://muse.ai/files/1573856739136021/1442079844790987/w6ztlrb21jc1c356uv2cwcxb/huayin-ai-harmony.zip" -o source.zip
           unzip -q source.zip
           cp -a huayin-ai-harmony/. .
 
